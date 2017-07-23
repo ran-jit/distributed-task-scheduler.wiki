@@ -18,8 +18,8 @@ Distributed task scheduler is a Java implementation for handling tasks in distri
 
 	 * @param taskSchedulerProperties
 	          1. @default: Scheduler configuration properties (by default the properties are loaded from "task-scheduler.properties" file from internal resources)
-	          2.  @param String taskSchedulerPropertiesFilePath - Scheduler properties file path
-	          3.  @param Properties taskSchedulerProperties - Scheduler properties
+	          2. @param String taskSchedulerPropertiesFilePath - Scheduler properties file path
+	          3. @param Properties taskSchedulerProperties - Scheduler properties
 
 #### [task-scheduler-properties](https://github.com/ran-jit/distributed-task-scheduler/blob/master/src/main/resources/task-scheduler.properties)
 
