@@ -47,3 +47,4 @@ Configure the below mentioned properties to enabled Tracker GUI.
         tracker.gui.port=8060
 
 Tracker GUI is enabled in, http://localhost:8060/tracker
+![Task scheduler tracker GUI](https://github.com/ran-jit/distributed-task-scheduler/blob/master/src/main/resources/task-scheduler-gui.png)
