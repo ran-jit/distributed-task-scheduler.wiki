@@ -1,6 +1,6 @@
 #### Welcome to the distributed-task-scheduler wiki!
 
-### Distributed Scheduler using Redis data cache.
+### Distributed Task Scheduler using Redis data cache.
 
 Distributed task scheduler is a Java implementation for handling tasks in distributed environment using Redis. It has the following features:
 
